@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style2455.css">
+    <title>Телеканалы</title>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header__logo">
+                <img src="img/sign.png" alt="logo">
+                <p class="header__logo-name">Видеосервис</p>
+            </div>
+            <form action="#">
+                <input class="header__search-txt" type="text" placeholder="Поиск...">
+                <input type="button" value="Найти">
+            </form>
+            <a href="#loginModal" class="login-button">Войти</a>
+        </header>
+
+        <nav class="nav">
+            <a class="nav__a" href="index.html">Фильмы</a>
+            <a class="nav__a" href="avulus.html">Телеканалы</a>
+        </nav>
+
+        <main class="custom-scroll">
+            <div class="first__canal">
+                <img class="first__logo" src="img/logo.png" alt="Первый канал">
+                <div class="canal-info">
+                    <h3>Первый канал</h3>
+                    <button class="news">13:00 Новости (с субтитрами)</button>
+                    <button class="jens">14:00 Давай поженимся</button>
+                    <button class="dr__news">15:00 Другие новости</button>
+                </div>
+            </div>
+            <div class="dvadva">
+                <img class="dva__dva" src="img/logo(1).png" alt="2x2">
+                <div class="canal-info">
+                    <h3>2x2</h3>
+                    <button class="mult__tv">13:00 МУЛЬТ ТВ. Сезон 4, 7 серия</button>
+                    <button class="podozr">14:00 ПОДОЗРИТЕЛЬНАЯ СОВА. Сезон 7, 7 серия</button>
+                    <button class="burdashev">15:00 БУРДАШЕВ. Сезон 1, серия 20</button>
+                </div>
+            </div>
+            <div class="rbk">
+                <img src="img/logo(2).png" alt="РБК">
+                <div class="canal-info">
+                    <h3>РБК</h3>
+                    <button class="goruch">13:00 ДЕНЬ. Горючая смесь: как бороться с суррогатом на АЗС</button>
+                    <button class="glavtem">14:00 ДЕНЬ. Главные темы</button>
+                    <button class="glav_newws">15:00 Главные новости</button>
+                </div>
+            </div>
+            <div class="amedia">
+                <img src="img/logo(3).png" alt="AMEDIA PREMIUM">
+                <div class="canal-info">
+                    <h3>AMEDIA PREMIUM</h3>
+                    <button class="klientdie">13:00 Клиент всегда мёртв</button>
+                    <button class="golodn">14:00 Голодные игры: Сойка-пересмешница. Часть I</button>
+                    <button class="sex">15:00 Секс в большом городе</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <img src="img/logo.svg" alt="logo">
+            <div class="footer__info">
+                <p class="footer__info-p">426057,Россия,Удмуртская Республика,г.Ижевск,ул.Карла-Маркса</p>
+                <p class="footer__info-p">+7 (3412) 93-88-61, 43-29-29</p>
+                <a class="footer__info-a" href="https://htc-cs.ru">htc-cs.ru</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal">
+            <a href="#" class="modal__close" aria-label="Закрыть">&times;</a>
+            <p class="modal__title">Вход</p>
+            <input class="modal__txt-input" placeholder="Логин" type="text">
+            <input class="modal__txt-input" placeholder="Пароль" type="password">
+            <div class="modal__checkbox-wrapper">
+                <input class="modal__checkbox" type="checkbox" name="remember" id="remember" value="remember">
+                <label class="modal__checkbox-txt" for="remember">Запомнить</label>
+            </div>
+            <input type="button" class="login-button" value="Войти">
+        </div>
+    </div>
+</body>
+</html>
